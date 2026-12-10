@@ -4597,11 +4597,11 @@ body.look-plain .photo-strip.strip-n1 { --n: 1; }
 body.look-plain .photo-strip.strip-n2 { --n: 2; }
 body.look-plain .photo-strip.strip-n3 { --n: 3; }
 body.look-plain .photo-strip.strip-n4 { --n: 4; }
-body.look-plain .photo-strip > img { display: block; width: 100%; height: 230px; object-fit: cover; background: #d8d8d2; border-radius: 0; margin: 0; }
+body.look-plain .photo-strip > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; min-height: 230px; max-height: 420px; object-fit: cover; background: #d8d8d2; border-radius: 0; margin: 0; }
 body.look-plain .photo-strip.strip-gap-flush { gap: 0; }
 body.look-plain .photo-strip.strip-gap-spaced { gap: 8px; padding: 0 8px; }
 body.look-plain .photo-strip.strip-gap-boxed { gap: 10px; max-width: 1200px; margin-left: auto; margin-right: auto; padding: 0 20px; }
-body.look-plain .photo-strip.strip-gap-boxed > img { height: 200px; }
+body.look-plain .photo-strip.strip-gap-boxed > img { height: 200px; min-height: 0; }
 body.look-plain #services:has(.photo-strip), body.look-plain #why-us:has(.photo-strip), body.look-plain #gallery:has(.photo-strip) { padding-bottom: 0; }
 body.look-plain #process .container:has(.proc-photo) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; align-items: start; }
 body.look-plain #process .container:has(.proc-photo) .process-header { grid-column: 1 / -1; }
@@ -4611,8 +4611,8 @@ body.look-plain .process-step-photo { display: block; width: 100%; height: 160px
 body.look-plain #cta-band[style*="--cta-photo"] { background-image: linear-gradient(color-mix(in srgb, var(--color-primary) 86%, transparent), color-mix(in srgb, var(--color-primary) 86%, transparent)), var(--cta-photo); background-size: cover; background-position: center; padding-top: 72px; padding-bottom: 72px; }
 @media (max-width: 768px) {
   body.look-plain .photo-strip { grid-template-columns: 1fr 1fr; margin-top: 44px; }
-  body.look-plain .photo-strip > img, body.look-plain .photo-strip.strip-gap-boxed > img { height: 150px; }
-  body.look-plain .photo-strip > img:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  body.look-plain .photo-strip > img, body.look-plain .photo-strip.strip-gap-boxed > img { height: auto; min-height: 150px; max-height: 260px; }
+  body.look-plain .photo-strip > img:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: 8 / 3; }
   body.look-plain .photo-strip.strip-n5 > img:nth-child(5) { display: none; }
   body.look-plain #process .container:has(.proc-photo) { display: flex; flex-direction: column; }
   body.look-plain #process .container:has(.proc-photo) .process-header { order: 0; }
@@ -5025,7 +5025,7 @@ body.look-plain #hero.hero-variant-photo-beside + #trust-band.trust-variant-lift
 <article class="blog-card">
   <a href="/blog/cabinet-refacing-vs-new-cabinets-naples/" class="blog-card-link-overlay" aria-label="Cabinet Refacing vs. New Cabinets: How to Decide for a Naples Kitchen"></a>
   <div class="blog-card-img">
-    <img src="/images/blog/cabinet-refacing-vs-new-cabinets-naples.webp" alt="Pale wood cabinet doors and drawers with brass pulls" loading="lazy">
+    <img src="/images/blog/cabinet-refacing-vs-new-cabinets-naples.webp" alt="Greige slab cabinets with brass pulls, a light oak island and two black stools" loading="lazy">
     <span class="blog-card-badge">Comparison</span>
   </div>
   <div class="blog-card-body">
@@ -5038,7 +5038,7 @@ body.look-plain #hero.hero-variant-photo-beside + #trust-band.trust-variant-lift
 <article class="blog-card">
   <a href="/blog/how-long-does-a-kitchen-remodel-take-naples/" class="blog-card-link-overlay" aria-label="How Long Does a Kitchen Remodel Take in Naples? The Schedule in Weeks"></a>
   <div class="blog-card-img">
-    <img src="/images/blog/how-long-does-a-kitchen-remodel-take-naples.webp" alt="Base cabinets partly installed, one bay open with a drain stub in the wall" loading="lazy">
+    <img src="/images/blog/how-long-does-a-kitchen-remodel-take-naples.webp" alt="Taupe galley kitchen with a gas cooktop, window over the sink and a woven runner rug" loading="lazy">
     <span class="blog-card-badge">How-To</span>
   </div>
   <div class="blog-card-body">
@@ -5051,7 +5051,7 @@ body.look-plain #hero.hero-variant-photo-beside + #trust-band.trust-variant-lift
 <article class="blog-card">
   <a href="/blog/questions-to-ask-a-kitchen-remodeling-contractor-naples/" class="blog-card-link-overlay" aria-label="Questions to Ask a Kitchen Remodeling Contractor in Naples Before You Sign"></a>
   <div class="blog-card-img">
-    <img src="/images/blog/questions-to-ask-a-kitchen-remodeling-contractor-naples.webp" alt="Older kitchen with oak cabinets and a tiled counter, a tape measure and tile samples on top" loading="lazy">
+    <img src="/images/blog/questions-to-ask-a-kitchen-remodeling-contractor-naples.webp" alt="Kitchen with white upper cabinets, dark green lower cabinets and island, and a herringbone wood floor" loading="lazy">
     <span class="blog-card-badge">How-To</span>
   </div>
   <div class="blog-card-body">
@@ -5064,7 +5064,7 @@ body.look-plain #hero.hero-variant-photo-beside + #trust-band.trust-variant-lift
 <article class="blog-card">
   <a href="/blog/kitchen-remodel-mistakes-to-avoid-naples/" class="blog-card-link-overlay" aria-label="What Not to Do in a Kitchen Remodel: Mistakes That Cost Naples Homeowners Weeks"></a>
   <div class="blog-card-img">
-    <img src="/images/blog/kitchen-remodel-mistakes-to-avoid-naples.webp" alt="Kitchen with cream cabinets, a dark green island with a rounded white top and two stools" loading="lazy">
+    <img src="/images/blog/kitchen-remodel-mistakes-to-avoid-naples.webp" alt="Kitchen with cream cabinets, a teal island with two wooden stools and a white fridge" loading="lazy">
     <span class="blog-card-badge">Tips & Advice</span>
   </div>
   <div class="blog-card-body">
@@ -5077,7 +5077,7 @@ body.look-plain #hero.hero-variant-photo-beside + #trust-band.trust-variant-lift
 <article class="blog-card">
   <a href="/blog/kitchen-colors-that-wont-date-naples/" class="blog-card-link-overlay" aria-label="Kitchen Colors That Won't Date in a Naples Home"></a>
   <div class="blog-card-img">
-    <img src="/images/blog/kitchen-colors-that-wont-date-naples.webp" alt="Kitchen with cream cabinets, a navy island with four stools and a marble backsplash" loading="lazy">
+    <img src="/images/blog/kitchen-colors-that-wont-date-naples.webp" alt="White kitchen with a sea-glass green tile backsplash and a built-in breakfast nook bench" loading="lazy">
     <span class="blog-card-badge">Local Guide</span>
   </div>
   <div class="blog-card-body">
